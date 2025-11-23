@@ -1,0 +1,22 @@
+newmtl base1
+Ns 100.000
+d 1.00000
+illum 2
+Kd 1.00000 1.00000 1.00000
+Ka 0.00000 0.00000 0.00000
+Ks 1.00000 1.00000 1.00000
+Ke 0.00000e+0 0.00000e+0 0.00000e+0
+map_Kd voltmeter_base_color.png
+map_Ks voltmeter_base_rough.png
+map_bump voltmeter_base_nmap.png
+newmtl details
+Ns 100.000
+d 1.00000
+illum 2
+Kd 1.00000 1.00000 1.00000
+Ka 0.00000 0.00000 0.00000
+Ks 1.00000 1.00000 1.00000
+Ke 0.00000e+0 0.00000e+0 0.00000e+0
+map_Kd voltmeter_details_color.png
+map_Ks voltmeter_details_rough.png
+map_bump voltmeter_details_nmap.png
